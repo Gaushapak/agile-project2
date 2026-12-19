@@ -21,7 +21,7 @@ The project is developed using the Agile methodology with continuous development
 •	JavaScript – Client-Side Functionality
 •	MySQL – Database Management
 
-## Branching Strategy
+### Branching Strategy
 •	main – Stable project version
 •	feature/login – Login functionality development
 •	feature/register – Registration functionality development
